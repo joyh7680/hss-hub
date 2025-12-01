@@ -22,7 +22,7 @@ function LoginForm() {
     e.preventDefault();
     setLoginError('');
 
-    // 🔹 앞뒤 공백 제거
+    //  앞뒤 공백 제거
     const trimmedEmail = email.trim();
     const trimmedPassword = password.trim();
 
@@ -30,14 +30,14 @@ function LoginForm() {
     setEmail(trimmedEmail);
     setPassword(trimmedPassword);
 
-    // 🔹 공백 또는 미입력 검증
+    //  공백 또는 미입력 검증
     if (!trimmedEmail || !trimmedPassword) {
       dispatch(clearError());
       setLoginError('이메일과 비밀번호를 모두 입력해주세요.');
       return;
     }
 
-    // 🔹 로그인 시도
+    // 로그인 시도
     const result = await dispatch(
       login({
         userEmail: trimmedEmail,
@@ -54,7 +54,7 @@ function LoginForm() {
     <div className="loginForm-card">
       <h1 className="loginForm-title">로그인</h1>
 
-      {/* ✅ onSubmit으로 제출 */}
+      {/* onSubmit으로 제출 */}
       <form className="loginForm-container" onSubmit={handleSubmit}>
         {/* 이메일 */}
         <FormField label="이메일" htmlFor="login-email">

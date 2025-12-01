@@ -50,8 +50,10 @@
 
 .lecture-card-wrapper .title {
   font-size: var(--font-size-md);
+  height: 50px;
   font-weight: bold;
   line-height: 24px;
+  word-break: keep-all;
 }
 
 .lecture-card-wrapper .author,
